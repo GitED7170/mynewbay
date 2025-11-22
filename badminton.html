@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>羽毛球 - 我的个人主页</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* 新增的运动员图片样式 */
+        .player-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+        
+        .player-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .player-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .player-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #667eea;
+            margin: 0 auto 15px;
+        }
+        
+        .player-name {
+            font-weight: bold;
+            color: #4a5568;
+            margin-bottom: 5px;
+            font-size: 1.1em;
+        }
+        
+        .player-country {
+            color: #718096;
+            font-size: 0.9em;
+        }
+        
+        .badminton-header-img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 25px 0;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航菜单 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">我的主页</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">首页</a></li>
+                <li><a href="about.html" class="nav-link">关于我</a></li>
+                <li><a href="badminton.html" class="nav-link active">羽毛球</a></li>
+                <li><a href="literature.html" class="nav-link">文学</a></li>
+                <li><a href="military.html" class="nav-link">军事</a></li>
+                <li><a href="technology.html" class="nav-link">技术</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <div class="container">
+        <header class="page-header">
+            <h1>羽毛球</h1>
+            <p>我的羽毛球爱好和运动经历</p>
+        </header>
+
+        <!-- 羽毛球主题图片 -->
+        <img src="images/badminton-main.jpg" alt="羽毛球运动" class="badminton-header-img">
+
+        <section class="content-section">
+            <h2>为什么喜欢羽毛球</h2>
+            <p>羽毛球是一项充满活力和技巧的运动，它不仅能锻炼身体，还能培养反应速度和战略思维。</p>
+            <p>我喜欢在球场上挥洒汗水的感觉，以及比赛中与对手的精彩对决。</p>
+        </section>
+
+        <section class="content-section">
+            <h2>我的羽毛球经历</h2>
+            <ul>
+                <li>从高中开始接触羽毛球，至今已有3年球龄</li>
+                <li>目前开始专业训练</li>
+                <li>每周至少打1次羽毛球，保持运动习惯</li>
+                <li>喜欢观看国际羽毛球赛事，支持中国国家队</li>
+            </ul>
+        </section>
+
+               <section class="content-section">
+            <h2>喜欢的羽毛球明星</h2>
+            <p>以下是我欣赏的羽毛球运动员，他们在赛场上展现了卓越的技术和体育精神。</p>
+            
+            <div class="player-grid">
+                <!-- 陶菲克 -->
+                <div class="player-card">
+                    <img src="images/players/taofeike.jpg" alt="陶菲克" class="player-img">
+                    <div class="player-name">陶菲克</div>
+                    <div class="player-country">INDONESIA</div>
+                </div>
+                
+                <!-- 林丹 -->
+                <div class="player-card">
+                    <img src="images/players/lindan.jpg" alt="林丹" class="player-img">
+                    <div class="player-name">林丹</div>
+                    <div class="player-country">CHINA</div>
+                </div>
+                
+                <!-- 李宗伟 -->
+                <div class="player-card">
+                    <img src="images/players/lizongwei.jpg" alt="李宗伟" class="player-img">
+                    <div class="player-name">李宗伟</div>
+                    <div class="player-country">MAYLASIA</div>
+                </div>
+                
+                <!-- 谌龙 -->
+                <div class="player-card">
+                    <img src="images/players/chenlong.jpg" alt="谌龙" class="player-img">
+                    <div class="player-name">谌龙</div>
+                    <div class="player-country">CHINA</div>
+                </div>
+                
+                <!-- 桃田贤斗 -->
+                <div class="player-card">
+                    <img src="images/players/taotianxiandou.jpg" alt="桃田贤斗" class="player-img">
+                    <div class="player-name">桃田贤斗</div>
+                    <div class="player-country">JAPAN</div>
+                </div>
+                
+                <!-- 安赛龙 -->
+                <div class="player-card">
+                    <img src="images/players/ansailong.jpg" alt="安赛龙" class="player-img">
+                    <div class="player-name">安赛龙</div>
+                    <div class="player-country">DENMARK</div>
+                </div>
+                
+                <!-- 石宇奇 -->
+                <div class="player-card">
+                    <img src="images/players/shiyuqi.jpg" alt="石宇奇" class="player-img">
+                    <div class="player-name">石宇奇</div>
+                    <div class="player-country">CHINA</div>
+                </div>
+                
+                <!-- 昆拉武特 -->
+                <div class="player-card">
+                    <img src="images/players/kunlawute.jpg" alt="昆拉武特" class="player-img">
+                    <div class="player-name">昆拉武特</div>
+                    <div class="player-country">THAILAND</div>
+                </div>
+            </div>
+        </section>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="technology.html" class="btn">查看技术兴趣</a>
+            <a href="military.html" class="btn">查看军事兴趣</a>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>&copy; 2025 我的个人主页 - 使用HTML和CSS创建</p>
+    </footer>
+</body>
+</html>
